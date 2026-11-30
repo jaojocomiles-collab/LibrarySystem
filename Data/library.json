@@ -1,0 +1,16 @@
+{
+  "Books": [
+    { "Id": 1, "Title": "Clean Code", "Author": "Robert C. Martin", "Category": "Programming", "TotalCopies": 3, "AvailableCopies": 2 },
+    { "Id": 2, "Title": "Head First Design Patterns", "Author": "Eric Freeman", "Category": "Programming", "TotalCopies": 2, "AvailableCopies": 2 },
+    { "Id": 3, "Title": "The Great Gatsby", "Author": "F. Scott Fitzgerald", "Category": "Fiction", "TotalCopies": 2, "AvailableCopies": 2 },
+    { "Id": 4, "Title": "The Alchemist", "Author": "Paulo Coelho", "Category": "Fiction", "TotalCopies": 1, "AvailableCopies": 1 }
+  ],
+  "Members": [
+    { "Id": 1, "FullName": "Maria Santos", "Email": "maria.santos@example.com", "JoinedOn": "2026-08-15T00:00:00" },
+    { "Id": 2, "FullName": "Juan Dela Cruz", "Email": "juan.delacruz@example.com", "JoinedOn": "2026-09-02T00:00:00" }
+  ],
+  "Loans": [
+    { "Id": 1, "BookId": 1, "MemberId": 1, "BorrowedOn": "2026-11-10T00:00:00", "DueOn": "2026-11-17T00:00:00", "ReturnedOn": null, "FinePaid": 0 },
+    { "Id": 2, "BookId": 3, "MemberId": 2, "BorrowedOn": "2026-11-01T00:00:00", "DueOn": "2026-11-08T00:00:00", "ReturnedOn": "2026-11-07T00:00:00", "FinePaid": 0 }
+  ]
+}
